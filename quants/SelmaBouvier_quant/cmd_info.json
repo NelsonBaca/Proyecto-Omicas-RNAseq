@@ -1,0 +1,11 @@
+{
+    "salmon_version": "1.10.3",
+    "index": "index_simpson",
+    "libType": "A",
+    "mates1": "SelmaBouvier_R1.fastq.gz",
+    "mates2": "SelmaBouvier_R2.fastq.gz",
+    "threads": "4",
+    "validateMappings": [],
+    "output": "quants/SelmaBouvier_quant",
+    "auxDir": "aux_info"
+}

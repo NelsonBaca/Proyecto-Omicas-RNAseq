@@ -1,0 +1,59 @@
+TUTORIAL DE BIOINFORMÁTICA: RNA-SEQ (CASO LOS SIMPSON)
+Grupo: Obeso 2 (Marge, Patty, Selma) vs Normopeso (Bart, Lisa, Maggie)
+----------------------------------------------------------------------
+
+1. PREPARACIÓN DEL ENTORNO (CONDA)
+----------------------------------
+# Crear un entorno limpio para evitar conflictos de versiones (Python 3.10)
+conda create -n simpson_final -c conda-forge -c bioconda python=3.10 fastqc multiqc salmon -y
+
+# Activar el entorno para empezar a trabajar
+conda activate simpson_final
+
+2. CONTROL DE CALIDAD (CRITERIO 1.1)
+------------------------------------
+# Crear carpeta para los reportes
+mkdir -p qc_reports
+
+# Ejecutar FastQC para las muestras del grupo
+fastqc *Simpson*.fastq.gz *Bouvier*.fastq.gz -o qc_reports/
+
+# Generar reporte unificado con MultiQC
+multiqc qc_reports/ -o qc_reports/
+
+3. INDEXACIÓN DEL TRANSCRIPTOMA (PASO PREVIO)
+---------------------------------------------
+# Crear el índice binario a partir del archivo FASTA (Respetar mayúsculas)
+salmon index -t Referencia.fasta -i index_simpson
+
+4. CUANTIFICACIÓN CON SALMON (CRITERIO 1.2 Y 1.3)
+-------------------------------------------------
+# Crear carpeta para los resultados de expresión
+mkdir -p quants
+
+# Script en bucle para procesar los 6 personajes asignados
+muestras=("MargeSimpson" "PattyBouvier" "SelmaBouvier" "BartSimpson" "LisaSimpson" "MaggieSimpson")
+
+for s in "${muestras[@]}"
+do
+    echo "Procesando muestra: $s"
+    salmon quant -i index_simpson -l A \
+         -1 ${s}_R1.fastq.gz \
+         -2 ${s}_R2.fastq.gz \
+         -p 4 --validateMappings \
+         -o quants/${s}_quant
+done
+
+5. VALIDACIÓN DE RESULTADOS
+---------------------------
+# Verificar que los archivos quant.sf no estén vacíos (deben pesar aprox 152K)
+ls -lh quants/*/quant.sf
+
+# Verificar el porcentaje de mapeo en los logs
+grep "Mapping rate" quants/*/logs/salmon_quant.log
+
+----------------------------------------------------------------------
+PRÓXIMO PASO: Análisis de Expresión Diferencial en RStudio usando:
+- Carpetas en 'quants/'
+- Archivo 'Transcrito_a_Gen.tsv'
+----------------------------------------------------------------------

@@ -1,0 +1,13 @@
+Module	Section	Sample Name	Source
+FastQC	all_sections	BartSimpson_R1	/home/usuario/Documentos/Omicas/Actividad2/mubio03_act2/TallerGrupal_Ficheros/Fastqs/qc_reports/BartSimpson_R1_fastqc.zip
+FastQC	all_sections	BartSimpson_R2	/home/usuario/Documentos/Omicas/Actividad2/mubio03_act2/TallerGrupal_Ficheros/Fastqs/qc_reports/BartSimpson_R2_fastqc.zip
+FastQC	all_sections	LisaSimpson_R1	/home/usuario/Documentos/Omicas/Actividad2/mubio03_act2/TallerGrupal_Ficheros/Fastqs/qc_reports/LisaSimpson_R1_fastqc.zip
+FastQC	all_sections	LisaSimpson_R2	/home/usuario/Documentos/Omicas/Actividad2/mubio03_act2/TallerGrupal_Ficheros/Fastqs/qc_reports/LisaSimpson_R2_fastqc.zip
+FastQC	all_sections	MaggieSimpson_R1	/home/usuario/Documentos/Omicas/Actividad2/mubio03_act2/TallerGrupal_Ficheros/Fastqs/qc_reports/MaggieSimpson_R1_fastqc.zip
+FastQC	all_sections	MaggieSimpson_R2	/home/usuario/Documentos/Omicas/Actividad2/mubio03_act2/TallerGrupal_Ficheros/Fastqs/qc_reports/MaggieSimpson_R2_fastqc.zip
+FastQC	all_sections	MargeSimpson_R1	/home/usuario/Documentos/Omicas/Actividad2/mubio03_act2/TallerGrupal_Ficheros/Fastqs/qc_reports/MargeSimpson_R1_fastqc.zip
+FastQC	all_sections	MargeSimpson_R2	/home/usuario/Documentos/Omicas/Actividad2/mubio03_act2/TallerGrupal_Ficheros/Fastqs/qc_reports/MargeSimpson_R2_fastqc.zip
+FastQC	all_sections	PattyBouvier_R1	/home/usuario/Documentos/Omicas/Actividad2/mubio03_act2/TallerGrupal_Ficheros/Fastqs/qc_reports/PattyBouvier_R1_fastqc.zip
+FastQC	all_sections	PattyBouvier_R2	/home/usuario/Documentos/Omicas/Actividad2/mubio03_act2/TallerGrupal_Ficheros/Fastqs/qc_reports/PattyBouvier_R2_fastqc.zip
+FastQC	all_sections	SelmaBouvier_R1	/home/usuario/Documentos/Omicas/Actividad2/mubio03_act2/TallerGrupal_Ficheros/Fastqs/qc_reports/SelmaBouvier_R1_fastqc.zip
+FastQC	all_sections	SelmaBouvier_R2	/home/usuario/Documentos/Omicas/Actividad2/mubio03_act2/TallerGrupal_Ficheros/Fastqs/qc_reports/SelmaBouvier_R2_fastqc.zip

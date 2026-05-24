@@ -1,0 +1,11 @@
+{
+    "salmon_version": "1.10.3",
+    "index": "index_simpson",
+    "libType": "A",
+    "mates1": "MargeSimpson_R1.fastq.gz",
+    "mates2": "MargeSimpson_R2.fastq.gz",
+    "threads": "4",
+    "validateMappings": [],
+    "output": "quants/Marge_quant",
+    "auxDir": "aux_info"
+}
